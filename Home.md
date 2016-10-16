@@ -20,4 +20,4 @@
             sleep and then wake up in a minute.
 
         wakeup -f -d 16:10:2016:15:08:02
-            sleep and then wake up to the 10/16/2016 15/08/02.
+            sleep and then wake up to the 10/16/2016 15:08:02.
