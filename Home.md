@@ -4,10 +4,10 @@
        wakeup [-f] [--help] {<-s secons count> | <-d datetime format>}
 
 ## OPTIONS:
--f     sleep immediately after launch
---help this help
-*-s     wake up after a specified number of seconds
-*-d     wake up at a specified time and date in the format dd:mm:yyyy:hh:mm:ss
+* -f     sleep immediately after launch
+* --help this help
+-s     wake up after a specified number of seconds
+-d     wake up at a specified time and date in the format dd:mm:yyyy:hh:mm:ss
            where:
                dd - day
                mm - month
