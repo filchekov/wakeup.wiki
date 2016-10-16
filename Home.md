@@ -1,4 +1,4 @@
-# wake up for windows. autor: filchekov vyacheslav. e-mail: filchekov@mail.ru freeware product.
+# wake up for windows. autor: filchekov vyacheslav. e-mail: filchekov@mail.ru freeware.
 
 ## COMMAND SYNTAX:
        wakeup [-f] [--help] {<-s secons_count> | <-d datetime_format>}
