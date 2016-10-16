@@ -1,7 +1,7 @@
 # wake up for windows. autor: filchekov vyacheslav. e-mail: filchekov@mail.ru freeware product.
 
 ## COMMAND SYNTAX:
-       wakeup [-f] [--help] {<-s secons count> | <-d datetime format>}
+       wakeup [-f] [--help] {<-s secons_count> | <-d datetime_format>}
 
 ## OPTIONS:
     -f     sleep immediately after launch
