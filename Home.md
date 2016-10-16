@@ -1,9 +1,9 @@
-wake up for windows. autor: filchekov vyacheslav. e-mail: filchekov@mail.ru
+# wake up for windows. autor: filchekov vyacheslav. e-mail: filchekov@mail.ru
 
-COMMAND SYNTAX:
+## COMMAND SYNTAX:
        wakeup [-f] [--help] {<-s secons count> | <-d datetime format>}
 
-OPTIONS:
+## OPTIONS:
 -f     sleep immediately after launch
 --help this help
 -s     wake up after a specified number of seconds
@@ -15,7 +15,7 @@ OPTIONS:
                hh - hour
                mm - minute
                ss - second
-EXAMPLE:
+## EXAMPLE:
         wakeup -f -s 60
             sleep and then wake up in a minute.
 
